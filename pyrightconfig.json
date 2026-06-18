@@ -1,0 +1,13 @@
+{
+    "venvPath": ".",
+    "venv": ".venv",
+    "extraPaths": [
+        "api-digital-twin-platform/backend"
+    ],
+    "executionEnvironments": [
+        {
+            "root": "api-digital-twin-platform/backend",
+            "extraPaths": ["."]
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "d:\\MyProjects\\APEye-main\\.venv\\Scripts\\python.exe",
+    "python.analysis.extraPaths": [
+        "d:\\MyProjects\\APEye-main\\api-digital-twin-platform\\backend"
+    ],
+    "python.analysis.autoSearchPaths": true,
+    "python.envFile": "d:\\MyProjects\\APEye-main\\api-digital-twin-platform\\backend\\.env",
+    "python.languageServer": "Pylance"
+}
